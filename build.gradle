@@ -11,11 +11,8 @@ repositories {
     maven { url = 'https://maven.fabricmc.net/' }
 }
 
-sourceSets {
-    client {
-        java { srcDirs = ['src/client/java'] }
-        resources { srcDirs = ['src/client/resources'] }
-    }
+loom {
+    splitEnvironmentSourceSets()
 }
 
 dependencies {
