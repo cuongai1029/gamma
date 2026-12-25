@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "gamma",
+  "version": "${version}",
+  "name": "Gamma",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pavnguoc.gamma.GammaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*"
+  }
+}
